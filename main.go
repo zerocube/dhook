@@ -15,7 +15,7 @@ var webhookURL string
 const webhookURLEnvKey = "DHOOK_URL"
 
 // Change this for a release. The -X linker flag cannot change a const.
-const version = "0.2.0"
+const version = "0.3.0"
 
 func main() {
 	// Flags for the main payload - Message and username
